@@ -1,0 +1,42 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Django
+*.log
+*.pot
+*.pyc
+*.sqlite3
+db.sqlite3
+media/
+staticfiles/
+static/
+local_settings.py
+
+# Environment
+.env
+*.env
+.env.*
+
+# Virtual Environments
+venv/
+.venv/
+
+
+# VSCode / PyCharm / Editors
+.vscode/
+
+
+# Migrations (optional: keep only if you don't want to version them early)
+**/migrations/
+!**/migrations/__init__.py
+
+# Byte-compiled / cache
+__pycache__/
+*.py[cod]
+
+
+
+
+
